@@ -18,7 +18,7 @@ Mako==1.4.3
 MarkupSafe==3.0.4
 opentelemetry-api==1.45.2
 packaging==26.3
-pika==1.5.0
+pika==1.5.1
 pluggy==1.7.0
 prometheus-client==0.26.0
 psycopg==3.3.9
